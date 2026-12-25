@@ -1,0 +1,8 @@
+{
+  "name": "Fteen",
+  "description": "A refined personal AI agent workspace with atmospheric modern design, dual light/dark themes, and Arabic RTL / English LTR support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
